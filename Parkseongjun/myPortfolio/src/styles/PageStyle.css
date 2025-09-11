@@ -1,0 +1,346 @@
+.profileSection {
+  margin: 0;
+  height: 100vh;
+  background-color: #383535;
+  color: #fff;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+}
+
+.profileTitle {
+  margin: 0;
+  text-align: center;
+  padding-top: 60px;
+  font-size: 30px;
+  margin-bottom: 60px;
+}
+
+.profile {
+  display: flex;
+  justify-content: center;
+  margin-top: 80px;
+  padding: 50px;
+  border: 1px solid #fff;
+  border-radius: 20px;
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+.profileImg {
+  width: 200px;
+  border-radius: 50%;
+}
+
+.githubUrl {
+  text-decoration: none;
+  color: black;
+  background-color: aquamarine;
+  border-radius: 10px;
+  text-align: center;
+  padding: 7px;
+}
+
+.githubUrl:hover {
+  background-color: #6fae99;
+}
+
+.introduce {
+  margin-left: 40px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  font-size: 20px;
+}
+
+.icons {
+  width: 70px;
+  height: 70px;
+  padding: 10px;
+}
+
+.skill {
+  text-align: center;
+  margin-top: 100px;
+}
+
+.section {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+}
+
+.repoBox {
+  padding: 10px;
+}
+
+.title {
+  text-align: center;
+  font-size: 20px;
+  margin-top: 30px;
+  margin-bottom: 30px;
+}
+
+.repos {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-around;
+  align-items: center;
+  gap: 20px;
+}
+
+.repo {
+  width: 400px;
+  height: 230px;
+  background-color: aquamarine;
+  border-radius: 10px;
+}
+
+.repoTitle {
+  text-decoration: none;
+  display: flex;
+  justify-content: center;
+  margin-top: 15px;
+  color: black;
+}
+
+.repoTitle:hover {
+  color: violet;
+}
+
+.description,
+.language,
+.pushed,
+.deployment {
+  padding: 10px;
+}
+
+.deploymentUrl {
+  text-decoration: none;
+  color: black;
+}
+
+.deploymentUrl:hover {
+  color: blue;
+  text-decoration: underline;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+}
+
+.nav {
+  position: fixed;
+  background-color: #fff;
+  margin: 10px;
+  border-radius: 10px;
+  border: 3px solid #42aaef;
+}
+
+.nav > a {
+  padding: 15px;
+  text-decoration: none;
+  color: black;
+}
+
+.nav > a:hover {
+  color: #42aaef;
+}
+
+/* Loading State */
+.profileImg.placeholder {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #555;
+  color: #fff;
+  font-size: 14px;
+  border: 2px dashed #888;
+}
+
+/* PR Stats Section */
+.prStatsSection {
+  margin: 0;
+  min-height: 100vh;
+  background-color: #2c3e50;
+  color: #fff;
+  padding: 60px 20px;
+}
+
+.sectionTitle {
+  text-align: center;
+  font-size: 30px;
+  margin-bottom: 60px;
+  color: #ecf0f1;
+}
+
+.prStatsGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 30px;
+  max-width: 800px;
+  margin: 0 auto 60px;
+}
+
+.statCard {
+  background: linear-gradient(135deg, #3498db, #2980b9);
+  border-radius: 15px;
+  padding: 30px 20px;
+  text-align: center;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3);
+  transition: transform 0.3s ease;
+}
+
+.statCard:hover {
+  transform: translateY(-5px);
+}
+
+.statNumber {
+  font-size: 2.5rem;
+  font-weight: bold;
+  margin-bottom: 10px;
+  color: #fff;
+}
+
+.statLabel {
+  font-size: 1.1rem;
+  color: #ecf0f1;
+  font-weight: 500;
+}
+
+.recentPRs {
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.recentPRs h4 {
+  text-align: center;
+  font-size: 24px;
+  margin-bottom: 30px;
+  color: #ecf0f1;
+}
+
+.prList {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.prItem {
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 10px;
+  padding: 20px;
+  border-left: 4px solid #3498db;
+  transition: all 0.3s ease;
+}
+
+.prItem:hover {
+  background: rgba(255, 255, 255, 0.15);
+  transform: translateX(5px);
+}
+
+.prHeader {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 10px;
+  flex-wrap: wrap;
+}
+
+
+.prTitle {
+  flex: 1;
+  color: #3498db;
+  text-decoration: none;
+  font-weight: 500;
+  font-size: 1.1rem;
+  transition: color 0.3s ease;
+}
+
+.prTitle:hover {
+  color: #5dade2;
+  text-decoration: underline;
+}
+
+.prState {
+  padding: 4px 12px;
+  border-radius: 20px;
+  font-size: 0.9rem;
+  font-weight: 500;
+}
+
+.prState.open {
+  background-color: #27ae60;
+  color: white;
+}
+
+.prState.merged {
+  background-color: #8e44ad;
+  color: white;
+}
+
+.prState.closed {
+  background-color: #e74c3c;
+  color: white;
+}
+
+.prMeta {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: #bdc3c7;
+  font-size: 0.9rem;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.prRepo {
+  background: rgba(52, 152, 219, 0.2);
+  padding: 4px 8px;
+  border-radius: 5px;
+  font-family: monospace;
+}
+
+.prDate {
+  color: #95a5a6;
+}
+
+.loading {
+  text-align: center;
+  font-size: 1.2rem;
+  color: #bdc3c7;
+  padding: 40px;
+}
+
+/* Responsive Design for PR Stats */
+@media (max-width: 768px) {
+  .prStatsGrid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+  }
+  
+  .statCard {
+    padding: 20px 15px;
+  }
+  
+  .statNumber {
+    font-size: 2rem;
+  }
+  
+  .prHeader {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+  }
+  
+  .prMeta {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
